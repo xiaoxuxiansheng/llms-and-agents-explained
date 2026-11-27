@@ -1,0 +1,19 @@
+# Part I · How LLMs Work
+
+**English** | [简体中文](README.zh-CN.md) · [Series home](../README.md)
+
+Start with the generation loop, then explore the model, memory, knowledge, and instruction following. Lesson 01 is available in both languages; Lessons 02–05 are planned.
+
+| Lesson | Question | Read |
+| --- | --- | --- |
+| 01 | How Does a Message Become an Answer? | [English](01-from-message-to-answer/README.md) · [中文](01-from-message-to-answer/README.zh-CN.md) |
+| 02 | Inside `model()`: How Does an LLM Use Context? | Coming soon |
+| 03 | When AI Says “I’ll Remember,” Where Does That Memory Go? | Coming soon |
+| 04 | Where Does an LLM’s Knowledge Come From? | Coming soon |
+| 05 | Answer, Translate, or Continue: How Does an LLM Know What to Do? | Coming soon |
+
+You can read the first lesson without an API key or model installation. Its code explains the logical flow and intentionally leaves model internals and performance optimizations for later.
+
+---
+
+**English** | [简体中文](README.zh-CN.md) · [Series home](../README.md)
