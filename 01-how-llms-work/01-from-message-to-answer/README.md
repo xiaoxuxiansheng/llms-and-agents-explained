@@ -437,4 +437,4 @@ But learning in public doesn’t mean presenting guesses as facts. I’ll check 
 
 **English** | [简体中文](README.zh-CN.md) · [Series home](../../README.md) · [Part I](../README.md)
 
-**Next:** Inside `model()`: How Does an LLM Use Context? — coming soon.
+**Next:** [Inside `model()`: How Does an LLM Use Context?](../02-inside-model/README.md)

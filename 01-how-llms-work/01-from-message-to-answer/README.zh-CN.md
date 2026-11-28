@@ -439,4 +439,4 @@ scores = model(context_ids)
 
 [English](README.md) | **简体中文** · [系列首页](../../README.zh-CN.md) · [第一卷目录](../README.zh-CN.md)
 
-**下一关：** 走进 `model()`：模型是怎样利用上下文的？——待更新。
+**下一关：** [走进 `model()`：模型是怎样利用上下文的？](../02-inside-model/README.zh-CN.md)
