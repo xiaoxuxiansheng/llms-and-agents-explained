@@ -1444,4 +1444,4 @@ scores = model(context_ids)
 
 **上一关：** [发出一条消息，AI 怎样生成回答？](../01-from-message-to-answer/README.zh-CN.md)
 
-**下一关：** AI 说“记住了”，到底记在哪里？——待更新。
+**下一关：** [AI 说“记住了”，到底记在哪里？](../03-memory-and-context/README.zh-CN.md)

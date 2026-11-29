@@ -8,17 +8,17 @@ For software engineers who can write code but haven’t studied machine learning
 
 **[Start with Lesson 01: How Does a Message Become an Answer? →](01-how-llms-work/01-from-message-to-answer/README.md)**
 
-**[New: Lesson 02 — Inside `model()`: How Does an LLM Use Context? →](01-how-llms-work/02-inside-model/README.md)**
+**[New: Lesson 03 — When AI Says “I’ll Remember,” Where Does That Memory Go? →](01-how-llms-work/03-memory-and-context/README.md)**
 
 No model download, API key, or machine learning background is needed for the first article. The code is explanatory pseudocode, not a runnable SDK tutorial.
 
-![Series roadmap, with Lesson 02 highlighted](assets/series-roadmap/roadmap-lesson-02.en.png)
+![Series roadmap, with Lesson 03 highlighted](assets/series-roadmap/roadmap-lesson-03.en.png)
 
 ## The learning path
 
 | Part | Question | Goal | Status |
 | --- | --- | --- | --- |
-| [I · How LLMs Work](01-how-llms-work/README.md) | What happens inside a language model? | From using AI to understanding its mechanisms | Lessons 01–02 available |
+| [I · How LLMs Work](01-how-llms-work/README.md) | What happens inside a language model? | From using AI to understanding its mechanisms | Lessons 01–03 available |
 | [II · Why LLMs Behave This Way](02-why-llms-behave-this-way/README.md) | Why does it work well sometimes and fail at others? | Turn understanding into better use | Locked · lessons to be defined |
 | [III · Connecting LLMs to Real-World Applications](03-llms-in-real-world-applications/README.md) | How do we put models to work in a real business? | From a demo to dependable delivery | Locked · lessons to be defined |
 
@@ -28,7 +28,7 @@ No model download, API key, or machine learning background is needed for the fir
 | --- | --- | --- |
 | 01 | How Does a Message Become an Answer? | [English](01-how-llms-work/01-from-message-to-answer/README.md) · [中文](01-how-llms-work/01-from-message-to-answer/README.zh-CN.md) |
 | 02 | Inside `model()`: How Does an LLM Use Context? | [English](01-how-llms-work/02-inside-model/README.md) · [中文](01-how-llms-work/02-inside-model/README.zh-CN.md) |
-| 03 | When AI Says “I’ll Remember,” Where Does That Memory Go? | Coming soon |
+| 03 | When AI Says “I’ll Remember,” Where Does That Memory Go? | [English](01-how-llms-work/03-memory-and-context/README.md) · [中文](01-how-llms-work/03-memory-and-context/README.zh-CN.md) |
 | 04 | Where Does an LLM’s Knowledge Come From? | Coming soon |
 | 05 | Answer, Translate, or Continue: How Does an LLM Know What to Do? | Coming soon |
 
@@ -54,6 +54,9 @@ README.zh-CN.md                 Chinese series home
     README.md                   English article
     README.zh-CN.md             Chinese article
   02-inside-model/
+    README.md                   English article
+    README.zh-CN.md             Chinese article
+  03-memory-and-context/
     README.md                   English article
     README.zh-CN.md             Chinese article
 02-why-llms-behave-this-way/     Part II: planned

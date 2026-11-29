@@ -1373,4 +1373,4 @@ In the next article, we'll unpack that promise: what stays in the current contex
 
 **Previous:** [How Does a Message Become an Answer?](../01-from-message-to-answer/README.md)
 
-**Next:** When AI Says “I’ll Remember,” Where Does That Memory Go? — coming soon.
+**Next:** [When AI Says “I’ll Remember,” Where Does That Memory Go?](../03-memory-and-context/README.md)
