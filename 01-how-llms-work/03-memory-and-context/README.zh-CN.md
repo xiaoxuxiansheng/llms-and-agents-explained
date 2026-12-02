@@ -2087,4 +2087,4 @@ answer = generate(context)
 
 **上一关：** [走进 `model()`：模型是怎样利用上下文的？](../02-inside-model/README.zh-CN.md)
 
-**下一关：** 我没教过它，它的知识从哪里来？——待更新。
+**下一关：** [我没教过它，它的知识从哪里来？](../04-where-knowledge-comes-from/README.zh-CN.md)

@@ -2014,4 +2014,4 @@ In the next article, we turn to the model’s parameters: **I never taught it th
 
 **Previous:** [Inside `model()`: How Does an LLM Use Context?](../02-inside-model/README.md)
 
-**Next:** Where Does an LLM’s Knowledge Come From? — coming soon.
+**Next:** [Where Does an LLM’s Knowledge Come From?](../04-where-knowledge-comes-from/README.md)
