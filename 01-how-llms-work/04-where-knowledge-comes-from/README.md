@@ -1331,4 +1331,4 @@ This article explained how training shapes assistant behavior. In the next artic
 
 **Previous:** [When AI Says “I’ll Remember,” Where Does That Memory Go?](../03-memory-and-context/README.md)
 
-**Next:** Answer, Translate, or Continue: How Does an LLM Know What to Do? — coming soon.
+**Next:** [Answer, Translate, or Continue: How Does an LLM Know What to Do?](../05-answer-translate-or-continue/README.md)

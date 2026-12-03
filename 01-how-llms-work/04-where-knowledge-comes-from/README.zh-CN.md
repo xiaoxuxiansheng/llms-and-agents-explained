@@ -1779,4 +1779,4 @@ model() 怎样把上下文加工成候选分数？
 
 **上一关：** [AI 说“记住了”，到底记在哪里？](../03-memory-and-context/README.zh-CN.md)
 
-**下一关：** 同一句话，AI 怎么知道该回答、翻译，还是续写？——待更新。
+**下一关：** [同一句话，AI 怎么知道该回答、翻译，还是续写？](../05-answer-translate-or-continue/README.zh-CN.md)

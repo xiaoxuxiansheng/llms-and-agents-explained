@@ -8,6 +8,8 @@ This part will connect the underlying mechanisms to practical use: understanding
 
 [Read Lesson 01 →](../01-how-llms-work/01-from-message-to-answer/README.md)
 
+[← Back to Lesson 05: Answer, Translate, or Continue](../01-how-llms-work/05-answer-translate-or-continue/README.md)
+
 ---
 
 **English** | [简体中文](README.zh-CN.md) · [Series home](../README.md)

@@ -8,17 +8,17 @@
 
 **[开始第一关：发出一条消息，AI 怎样生成回答 →](01-how-llms-work/01-from-message-to-answer/README.zh-CN.md)**
 
-**[最新第四关：我没教过它，它的知识从哪里来？ →](01-how-llms-work/04-where-knowledge-comes-from/README.zh-CN.md)**
+**[最新第五关：同一句话，AI 怎么知道该回答、翻译，还是续写？ →](01-how-llms-work/05-answer-translate-or-continue/README.zh-CN.md)**
 
 阅读第一篇不需要下载模型、准备 API Key，也不要求机器学习基础。文中的代码用于讲解机制，是伪代码，不是可以直接运行的 SDK 教程。
 
-![系列学习地图：当前在第一卷第 04 关](assets/series-roadmap/roadmap-lesson-04.zh-CN.png)
+![系列学习地图：当前在第一卷第 05 关](assets/series-roadmap/roadmap-lesson-05.published.zh-CN.png)
 
 ## 闯关路线
 
 | 卷 | 主题 | 我们要走到哪里 | 当前进度 |
 | --- | --- | --- | --- |
-| [第一卷 · 初入江湖](01-how-llms-work/README.zh-CN.md) | LLM 到底怎么运行 | 从会使用到懂机制 | 第 01–04 关已上线 |
+| [第一卷 · 初入江湖](01-how-llms-work/README.zh-CN.md) | LLM 到底怎么运行 | 从会使用到懂机制 | 五关全部上线 |
 | [第二卷 · 识破招式](02-why-llms-behave-this-way/README.zh-CN.md) | 为什么时灵时不灵 | 从理解原理到改善使用 | 待解锁，具体关卡待定 |
 | [第三卷 · 借力出招](03-llms-in-real-world-applications/README.zh-CN.md) | 让模型接入真实业务 | 从做出演示到可靠交付 | 待解锁，具体关卡待定 |
 
@@ -30,7 +30,7 @@
 | 02 | 走进 `model()`：模型是怎样利用上下文的？ | [English](01-how-llms-work/02-inside-model/README.md) · [中文](01-how-llms-work/02-inside-model/README.zh-CN.md) |
 | 03 | AI 说“记住了”，到底记在哪里？ | [English](01-how-llms-work/03-memory-and-context/README.md) · [中文](01-how-llms-work/03-memory-and-context/README.zh-CN.md) |
 | 04 | 我没教过它，它的知识从哪里来？ | [English](01-how-llms-work/04-where-knowledge-comes-from/README.md) · [中文](01-how-llms-work/04-where-knowledge-comes-from/README.zh-CN.md) |
-| 05 | 同一句话，AI 怎么知道该回答、翻译，还是续写？ | 待更新 |
+| 05 | 同一句话，AI 怎么知道该回答、翻译，还是续写？ | [English](01-how-llms-work/05-answer-translate-or-continue/README.md) · [中文](01-how-llms-work/05-answer-translate-or-continue/README.zh-CN.md) |
 
 ## 怎么读这个系列
 
@@ -62,6 +62,9 @@ README.zh-CN.md                 中文首页
   04-where-knowledge-comes-from/
     README.md                   第四篇英文正文
     README.zh-CN.md             第四篇中文正文
+  05-answer-translate-or-continue/
+    README.md                   第五篇英文正文
+    README.zh-CN.md             第五篇中文正文
 02-why-llms-behave-this-way/     第二卷：待解锁
 03-llms-in-real-world-applications/  第三卷：待解锁
 assets/                        共用的中英文配图
